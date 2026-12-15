@@ -1,4 +1,4 @@
-#include "static.hpp"
+#include "dynamic_array.hpp"
 
 int add(int a, int b)
 {
@@ -9,4 +9,3 @@ int multiply(int a, int b)
 {
     return a * b;
 }
-
