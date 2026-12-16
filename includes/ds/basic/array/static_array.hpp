@@ -2,7 +2,12 @@
 
 class StaticArray
 {
-public:
-    int add(int a, int b);
-    int multiply(int a, int b);
+    private:
+        int* arr;
+        int size;
+    public:
+        StaticArray(int s);
+        ~StaticArray();
+        int add(int a, int b);
+        int multiply(int a, int b);
 };

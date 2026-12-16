@@ -55,10 +55,16 @@ g++ --version
 
 1. Run a file for the first time. An error will appear, but this is expected.
 2. Open `.vscode/tasks.json`.
-3. In the `"args"` section, change `"${file}"` to:
+3. In the `"args"` section, change to:
 
    ```json
-   "${workspaceFolder}\\*.cpp"
+   "-fdiagnostics-color=always",
+   "-g",
+   "${file}",
+   "-I",
+   "${workspaceFolder}/includes",
+   "-o",
+   "${fileDirname}\\${fileBasenameNoExtension}.exe"
    ```
 
 4. Save the file and run again.
